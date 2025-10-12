@@ -34,7 +34,7 @@ export default function FeaturesSection() {
                     >
                         <div className="relative w-full max-w-3xl h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-2xl">
                             <Image
-                                src="https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0007.jpg"
+                                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=600&fit=crop"
                                 alt="API Features Dashboard"
                                 fill
                                 className="object-cover"
