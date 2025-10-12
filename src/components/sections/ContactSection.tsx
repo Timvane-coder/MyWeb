@@ -179,7 +179,7 @@ import Image from 'next/image'
                             <Mail className="w-6 h-6 text-[#3498DB] mt-1" />
                             <div>
                                 <h4 className="font-medium text-[#34495E]">Email</h4>
-                                <p className="text-[#7F8C8D]">Gmail</p>
+                                <p className="text-[#7F8C8D]">Smuwale5@gmail.com</p>
                             </div>
                         </div>
                         <div className="flex items-start space-x-4">
