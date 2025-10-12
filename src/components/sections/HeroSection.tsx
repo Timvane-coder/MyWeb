@@ -17,15 +17,15 @@ export default function HeroSection() {
     // Carousel images - replace these URLs with your own images
     const carouselImages = [
         {
-            src: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=600&fit=crop",
+            src: "https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0002.jpg",
             alt: "Security System 1"
         },
         {
-            src: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=600&fit=crop",
+            src: "https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0011.jpg",
             alt: "Security System 2"
         },
         {
-            src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=600&fit=crop",
+            src: "https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0004.jpg",
             alt: "Security System 3"
         }
     ]
@@ -133,13 +133,13 @@ export default function HeroSection() {
                         className="bg-gradient-to-r from-[#3498DB] to-[#2980B9] bg-clip-text text-transparent font-display"
                         whileHover={{ scale: 1.05 }}
                     >
-                        API
+                        Muwale 
                     </motion.span>
                     <motion.span
                         className="text-[#2C3E50] font-display"
                         whileHover={{ scale: 1.05 }}
                     >
-                        Nexus
+                        Security
                     </motion.span>
                 </motion.div>
 
@@ -270,7 +270,7 @@ export default function HeroSection() {
                 >
                     <div className="relative w-full h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-2xl">
                         <Image
-                            src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&h=600&fit=crop"
+                            src="https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0003.jpg"
                             alt="API Integration Illustration"
                             fill
                             className="object-cover"
