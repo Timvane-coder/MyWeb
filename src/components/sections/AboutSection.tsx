@@ -41,7 +41,7 @@ const AboutSection: React.FC = () => {
                     >
                         <div className="relative w-full max-w-sm h-64 rounded-xl overflow-hidden shadow-xl">
                             <Image
-                                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+                                src="https://raw.githubusercontent.com/Timvane-coder/MySite-/refs/heads/main/file/IMG-20251012-WA0007.jpg"
                                 alt="Business Analytics"
                                 fill
                                 className="object-cover"
