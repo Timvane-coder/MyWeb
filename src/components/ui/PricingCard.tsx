@@ -39,7 +39,7 @@ const PricingCard: React.FC<PricingCardProps> = ({ name, monthlyPrice, yearlyPri
                 <h3 className="text-2xl font-bold text-[#2C3E50]">{name}</h3>
             </div>
             <div className="text-5xl font-bold text-[#3498DB] mb-6">
-                ${price}
+                mk{price}
                 <span className="text-base font-normal text-[#7F8C8D]">/{isYearly ? 'year' : 'month'}</span>
             </div>
             <ul className="mb-8 flex-grow">
