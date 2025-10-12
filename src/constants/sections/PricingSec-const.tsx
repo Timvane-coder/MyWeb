@@ -4,21 +4,21 @@ import { Cloud, Shield, Zap } from "lucide-react";
 export const pricingTiers: PricingTier[] = [
     {
         name: 'Starter',
-        monthlyPrice: 9,
-        yearlyPrice: 86,
+        monthlyPrice: 90000,
+        yearlyPrice: 860000,
         features: [
             'Basic alarm monitoring',
             'Mobile app access',
             'Email notifications',
             '24/7 monitoring center',
         ],
-        cta: 'Start Free Trial',
+        cta: 'Starting Level',
         icon: Zap,
     },
     {
         name: 'Pro',
-        monthlyPrice: 99,
-        yearlyPrice: 990,
+        monthlyPrice: 99000,
+        yearlyPrice: 990000,
         features: [
             'Advanced surveillance system',
             'Video analytics & storage',
@@ -32,8 +32,8 @@ export const pricingTiers: PricingTier[] = [
     },
     {
         name: 'Enterprise',
-        monthlyPrice: 299,
-        yearlyPrice: 2990,
+        monthlyPrice: 2990000,
+        yearlyPrice: 29900000,
         features: [
             'Unlimited camera coverage',
             'Real-time threat intelligence',
