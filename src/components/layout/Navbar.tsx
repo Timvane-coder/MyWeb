@@ -91,8 +91,8 @@ export default function Navbar() {
                         whileTap={{ scale: 0.95 }}
                     >
                         <Link href="#home" className="text-2xl sm:text-3xl font-bold" onClick={() => handleNavClick('#home')}>
-                            <span className="bg-gradient-to-r from-[#3498DB] to-[#2980B9] bg-clip-text text-transparent">API</span>
-                            <span className="text-[#2C3E50]">Nexus</span>
+                            <span className="bg-gradient-to-r from-[#3498DB] to-[#2980B9] bg-clip-text text-transparent">Muwale</span>
+                            <span className="text-[#2C3E50]">App</span>
                         </Link>
                     </motion.div>
                     <div className="hidden md:flex items-center justify-center flex-grow">
