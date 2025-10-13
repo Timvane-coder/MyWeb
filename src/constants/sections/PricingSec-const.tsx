@@ -5,7 +5,7 @@ export const pricingTiers: PricingTier[] = [
     {
         name: 'Starter',
         monthlyPrice: 90000,
-        yearlyPrice: 860000,
+        yearlyPrice: 860,000,
         features: [
             'Basic alarm monitoring',
             'Mobile app access',
@@ -18,7 +18,7 @@ export const pricingTiers: PricingTier[] = [
     {
         name: 'Pro',
         monthlyPrice: 99000,
-        yearlyPrice: 990000,
+        yearlyPrice: 990,000,
         features: [
             'Advanced surveillance system',
             'Video analytics & storage',
@@ -32,8 +32,8 @@ export const pricingTiers: PricingTier[] = [
     },
     {
         name: 'Enterprise',
-        monthlyPrice: 2990000,
-        yearlyPrice: 29900000,
+        monthlyPrice: 120,000,
+        yearlyPrice: 2,200,000,
         features: [
             'Unlimited camera coverage',
             'Real-time threat intelligence',
