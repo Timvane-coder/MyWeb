@@ -91,7 +91,7 @@ const AboutSection: React.FC = () => {
                     transition={{ duration: 0.5, delay: 0.3 }}
                     viewport={{ once: true }}
                 >
-                    <h3 className="text-3xl font-bold text-[#2C3E50] mb-6 text-center">Ready to Scale Your API?</h3>
+                    <h3 className="text-3xl font-bold text-[#2C3E50] mb-6 text-center">Ready to Double Your Security?</h3>
                     <div className="bg-white rounded-xl shadow-xl p-8 max-w-3xl mx-auto">
                         <p className="text-lg text-[#34495E] mb-6">
                             Join thousands of Clients who have already Secure their Business and Homes with Muwale.
